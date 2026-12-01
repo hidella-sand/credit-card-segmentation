@@ -607,9 +607,9 @@ The project was completed as a group, with each member responsible for a differe
 
 | Team Member | Responsibility |
 | --- | --- |
-| Sandeep | Exploratory data analysis, data quality investigation, statistical analysis and feature recommendations |
-| Manikanta | Data preprocessing, feature engineering, K-means clustering, model comparison and evaluation |
-| Kevin | Customer segment profiling, visualisation, business recommendations and interpretation of results |
+| Sandeep Hidellarachchi 100008335| Exploratory data analysis, data quality investigation, statistical analysis and feature recommendations |
+| Manikanta Engalligi 100008155 | Data preprocessing, feature engineering, K-means clustering, model comparison and evaluation |
+| Kevin Luke Prashanth 100008184 | Customer segment profiling, visualisation, business recommendations and interpretation of results |
 
 Each stage builds on the findings and outputs of the previous stage.
 
